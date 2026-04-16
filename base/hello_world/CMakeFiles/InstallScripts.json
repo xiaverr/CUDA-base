@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/root/code/cuda/base/hello_world/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

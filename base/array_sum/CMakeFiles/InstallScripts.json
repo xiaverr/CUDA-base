@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/root/code/cuda/base/array_sum/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
